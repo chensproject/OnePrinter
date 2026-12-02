@@ -43,6 +43,7 @@
 
 | Windows | 下载地址 |
 | ----- | ----- |
+| 1.1.64 | <https://gitee.com/chenrongbin/oneprinter/releases/download/1.1.64/onePrinter.exe> |
 | 1.1.63 | <https://gitee.com/chenrongbin/oneprinter/releases/download/1.1.63/onePrinter.exe> |
 | 1.1.62 | <https://gitee.com/chenrongbin/oneprinter/releases/download/1.1.62/onePrinter.exe> |
 | 1.1.61 | <https://gitee.com/chenrongbin/oneprinter/releases/download/1.1.61/onePrinter.exe> |
@@ -52,7 +53,6 @@
 | 1.1.57 | <https://gitee.com/chenrongbin/oneprinter/releases/download/1.1.57/onePrinter.exe> |
 | 1.1.56 | <https://gitee.com/chenrongbin/oneprinter/releases/download/1.1.56/onePrinter.exe> |
 | 1.1.55 | <https://gitee.com/chenrongbin/oneprinter/releases/download/1.1.55/onePrinter.exe> |
-| 1.1.54 | <https://gitee.com/chenrongbin/oneprinter/releases/download/1.1.54/onePrinter.exe> |
 
 ### 客户端
 
@@ -330,6 +330,12 @@ OnePrinterClient.exe -uninstall
 得力dl720系列标签打印机默认设置可能存在毛边或锯齿问题，请在`首选项->图形->混色`调整为`无`
 
 ## 更新日志
+
+#### 1.1.64（2026年12月02日）
+
+**新增：**
+
+* 服务端【隔空打印】新增“稿纸打印”选项，用户端可自定义设计每日计划、习惯打卡、坐标网格纸、百数纸、作文格子纸、五线谱、十字绣网格纸等共6类50余种稿纸；
 
 #### 1.1.63（2026年11月24日）
 
@@ -1060,6 +1066,7 @@ OnePrinterClient.exe -uninstall
 * 域名绑定和注册授权功能。
 
 * 支持Base64功能。
+
 
 
 
